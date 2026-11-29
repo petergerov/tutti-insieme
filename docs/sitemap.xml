@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://petergerov.github.io/tutti-insieme/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://petergerov.github.io/tutti-insieme/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://petergerov.github.io/tutti-insieme/de.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://petergerov.github.io/tutti-insieme/" />
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://petergerov.github.io/tutti-insieme/de.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://petergerov.github.io/tutti-insieme/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://petergerov.github.io/tutti-insieme/de.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://petergerov.github.io/tutti-insieme/" />
@@ -30,17 +30,18 @@
   </url>
   <url>
     <loc>https://petergerov.github.io/tutti-insieme/first-steps.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://petergerov.github.io/tutti-insieme/first-steps.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://petergerov.github.io/tutti-insieme/erste-schritte.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://petergerov.github.io/tutti-insieme/first-steps.html" />
+    <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-0-name.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-1-welcome.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-2-first-steps.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-4-circle.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-5-add.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-6-files.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-7-catalogue.jpg</image:loc></image:image>
-    <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-8-play-now.jpg</image:loc></image:image>
+    <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-8-tap.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-a-9-player.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-b-1-listening.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/en-b-2-queued.jpg</image:loc></image:image>
@@ -51,17 +52,18 @@
   </url>
   <url>
     <loc>https://petergerov.github.io/tutti-insieme/erste-schritte.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://petergerov.github.io/tutti-insieme/first-steps.html" />
     <xhtml:link rel="alternate" hreflang="de" href="https://petergerov.github.io/tutti-insieme/erste-schritte.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://petergerov.github.io/tutti-insieme/first-steps.html" />
+    <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-0-name.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-1-welcome.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-2-first-steps.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-4-circle.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-5-add.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-6-files.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-7-catalogue.jpg</image:loc></image:image>
-    <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-8-play-now.jpg</image:loc></image:image>
+    <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-8-tap.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-a-9-player.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-b-1-listening.jpg</image:loc></image:image>
     <image:image><image:loc>https://petergerov.github.io/tutti-insieme/first-steps/de-b-2-queued.jpg</image:loc></image:image>
@@ -72,7 +74,7 @@
   </url>
   <url>
     <loc>https://petergerov.github.io/tutti-insieme/support.html</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://petergerov.github.io/tutti-insieme/sound-quality.html</loc>
